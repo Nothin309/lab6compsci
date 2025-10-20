@@ -1,11 +1,21 @@
-public Car(int id, String brand, String model, int year, String color, double price, String registrationNumber) {
-    this.id = id;
-    this.brand = brand;
-    this.model = model;
-    this.year = year;
-    this.color = color;
-    this.price = price;
-    this.registrationNumber = registrationNumber;
+public class Car {
+    private int id;
+    private String brand;
+    private String model;
+    private int year;
+    private String color;
+    private double price;
+    private String registrationNumber;
+
+    public Car(int id, String brand, String model, int year, String color, double price, String registrationNumber) {
+        this.id = id;
+        this.brand = brand;
+        this.model = model;
+        this.year = year;
+        this.color = color;
+        this.price = price;
+        this.registrationNumber = registrationNumber;
+    }
 
     public int getId() {
         return id;
@@ -14,7 +24,7 @@ public Car(int id, String brand, String model, int year, String color, double pr
         this.id = id;
     }
 
-    public String setBrand {
+    public String getBrand() {
         return brand;
     }
     public void setBrand(String brand) {
