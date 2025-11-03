@@ -39,4 +39,11 @@ public class Cache<T> {
 
         return cache.get(cache.size() - 1);
     }
+
+    public T getItemByIndex(int i) {
+        if (i < 0 || i >= cache.size()) {
+            return null
+        }
+        retrun cache.get(i);
+    }
 }
