@@ -24,5 +24,13 @@ public class Cache<T> {
         return cache.contains(item);
     }
 
+    public T getFirst() {
+        if (cache.isEmpty()) {
+            return null;
+        }
+
+        return cache.get(0);
+    }
+
 
 }
