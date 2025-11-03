@@ -9,5 +9,10 @@ public class Cache<T> {
         this.cache = new Array.list<>():
     }
 
-
+    public void add(T item) {
+        if (cache.size() >= capacity) {
+            cache.remove(0);
+        }
+        cache.add(item);
+    }
 }
