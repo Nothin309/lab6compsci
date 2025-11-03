@@ -1,12 +1,12 @@
-import.java.util.*;
+import java.util.*;
 
 public class Cache<T> {
     private final int capacity;
-    private finnal List<T> cache;
+    private final List<T> cache;
 
-    public cache(int p) {
+    public Cache(int p) {
         this.capacity = p;
-        this.cache = new Array.list<>():
+        this.cache = new ArrayList<>();
     }
 
     public void add(T item) {
@@ -42,8 +42,8 @@ public class Cache<T> {
 
     public T getItemByIndex(int i) {
         if (i < 0 || i >= cache.size()) {
-            return null
+            return null;
         }
-        retrun cache.get(i);
+        return cache.get(i);
     }
 }
