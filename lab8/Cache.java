@@ -46,4 +46,9 @@ public class Cache<T> {
         }
         return cache.get(i);
     }
+
+    @Override
+    public String toString() {
+        return cache.toString();
+    }
 }
