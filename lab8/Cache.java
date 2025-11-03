@@ -36,7 +36,6 @@ public class Cache<T> {
         if (cache.isEmpty()) {
             return null;
         }
-
         return cache.get(cache.size() - 1);
     }
 
